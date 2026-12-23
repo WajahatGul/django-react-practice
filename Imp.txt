@@ -1,0 +1,7 @@
+In the End:
+CORS_ALLOW_ALL_ORIGINS = True
+Middleware :    
+"corsheaders.middleware.CorsMiddleware",
+Settings in App:   
+"rest_framework",
+"corsheaders",
